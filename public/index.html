@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Transaction Explainer · Numpay Labs</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <nav>
+        <b>numpay<span aria-hidden="true">.</span></b
+        ><span>OPEN LABS / DEVELOPER DEMO</span>
+      </nav>
+      <header>
+        <p class="eyebrow">PAYMENTS, MADE UNDERSTANDABLE</p>
+        <h1>Transaction Explainer</h1>
+        <p>
+          Read a Base USDC receipt and turn transfer events into plain-language
+          facts.
+        </p>
+      </header>
+      <div class="grid">
+        <section class="card">
+          <h2>Try it yourself</h2>
+          <label for="hash">Base transaction hash</label
+          ><input id="hash" placeholder="0x…" /><button id="lookup">
+            Explain receipt</button
+          ><button id="sample" class="secondary">Load sample receipt</button>
+          <p id="status" role="status" aria-live="polite"></p>
+        </section>
+        <section class="card">
+          <h2>Review the result</h2>
+          <div id="review"></div>
+          <pre id="result">Your result will appear here.</pre>
+        </section>
+      </div>
+      <footer>
+        <p class="notice">
+          Real lookup is read-only. Sample receipts are explicitly labeled.
+          Wallet addresses and amounts on Base are public.
+        </p>
+        <a
+          href="https://github.com/NumPay-Payments/numpay-transaction-explainer"
+          >Source code</a
+        >
+        · <a href="https://docs.numpay.app">Numpay documentation</a>
+      </footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
